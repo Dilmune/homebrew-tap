@@ -1,24 +1,24 @@
 # typed: false
 # frozen_string_literal: true
 
-# Generated from the published v3.12.0 checksums. DO NOT EDIT.
+# Generated from the published v3.13.0 checksums. DO NOT EDIT.
 class Dcs < Formula
   desc "CLI for Dilmune Cloud Services"
   homepage "https://dilmune.com"
-  version "3.12.0"
+  version "3.13.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Dilmune/dcs-cli/releases/download/v3.12.0/dcs_darwin_amd64.tar.gz"
-      sha256 "8e4bce6d6da16061ec76312ea9dfa0e598f0dcc45cda304eec7f3a30c5217c09"
+      url "https://github.com/Dilmune/dcs-cli/releases/download/v3.13.0/dcs_darwin_amd64.tar.gz"
+      sha256 "8c15859fbf44796ed9b180eb5f539ff1a4153270e93f21ebfaef72a74615fe4a"
       define_method(:install) do
         bin.install "dcs"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Dilmune/dcs-cli/releases/download/v3.12.0/dcs_darwin_arm64.tar.gz"
-      sha256 "da9488af7aa7fb2d776c6ae937880c3d59bac4f3475e49515dd9bf4fdcddeaa6"
+      url "https://github.com/Dilmune/dcs-cli/releases/download/v3.13.0/dcs_darwin_arm64.tar.gz"
+      sha256 "bb7bd163ad29abaacc08489b2a64202f9d729cb8b1137cd89abb4f950bea2c23"
       define_method(:install) do
         bin.install "dcs"
       end
@@ -27,15 +27,15 @@ class Dcs < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Dilmune/dcs-cli/releases/download/v3.12.0/dcs_linux_amd64.tar.gz"
-      sha256 "92555853901d06f818e197b854b6ab39623f8c281164ceb5812cb9a9ba4a8dfa"
+      url "https://github.com/Dilmune/dcs-cli/releases/download/v3.13.0/dcs_linux_amd64.tar.gz"
+      sha256 "36fe64dbf655f16d2e9cc98a62ed2b583188806368ee360c3f7112cf807adc0f"
       define_method(:install) do
         bin.install "dcs"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Dilmune/dcs-cli/releases/download/v3.12.0/dcs_linux_arm64.tar.gz"
-      sha256 "f30411fd30121169d672f4df80751d54cf49894dea167ce063255d1774b48a5f"
+      url "https://github.com/Dilmune/dcs-cli/releases/download/v3.13.0/dcs_linux_arm64.tar.gz"
+      sha256 "22e83b7392f8c706d03c815ac8a9689c504cad742d7eea84907c02b465a9ce47"
       define_method(:install) do
         bin.install "dcs"
       end
